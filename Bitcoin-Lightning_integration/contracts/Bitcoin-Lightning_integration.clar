@@ -316,7 +316,6 @@
     fee-rate: (var-get contract-fee-rate)
   }
 )
-
 ;; Check if channel is operational
 (define-read-only (is-channel-operational (channel-id (buff 32)))
   (match (map-get? lightning-channels {channel-id: channel-id})
