@@ -216,7 +216,6 @@
     ))
   )
 )
-
 ;; Finalize channel closure (after dispute period)
 (define-public (finalize-closure (channel-id (buff 32)))
   (let (
