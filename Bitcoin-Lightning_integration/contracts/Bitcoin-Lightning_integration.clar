@@ -256,7 +256,6 @@
     new-timestamp
   )
 )
-
 ;; Add channel to user's channel list
 (define-private (add-channel-to-user (user principal) (channel-id (buff 32)))
   (let (
