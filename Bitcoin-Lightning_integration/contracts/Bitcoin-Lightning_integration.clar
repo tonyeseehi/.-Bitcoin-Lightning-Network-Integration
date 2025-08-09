@@ -87,7 +87,6 @@
     }))
   )
 )
-
 ;; Open a Lightning Network channel
 (define-public (open-channel 
   (channel-id (buff 32))
