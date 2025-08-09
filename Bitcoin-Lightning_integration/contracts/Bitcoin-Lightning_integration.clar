@@ -266,7 +266,6 @@
     (ok true)
   )
 )
-
 ;; Update node statistics
 (define-private (update-node-stats (node principal) (capacity-change uint))
   (let (
