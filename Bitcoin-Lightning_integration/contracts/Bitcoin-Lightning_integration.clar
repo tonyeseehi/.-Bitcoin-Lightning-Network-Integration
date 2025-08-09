@@ -129,7 +129,6 @@
     (ok channel-id)
   )
 )
-
 ;; Confirm channel opening (called by counterparty)
 (define-public (confirm-channel (channel-id (buff 32)))
   (let (
