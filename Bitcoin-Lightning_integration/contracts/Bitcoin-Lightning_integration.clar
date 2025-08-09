@@ -74,7 +74,6 @@
 (define-constant PAYMENT_FAILED u2)
 
 ;; Public Functions
-
 ;; Register a Lightning Network node
 (define-public (register-node (public-key (buff 33)) (alias (string-ascii 32)))
   (begin
