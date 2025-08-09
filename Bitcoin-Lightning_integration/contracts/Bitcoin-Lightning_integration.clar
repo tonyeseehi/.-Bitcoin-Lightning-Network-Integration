@@ -246,7 +246,6 @@
 )
 
 ;; Private Functions
-
 ;; Get current timestamp (increments on each call)
 (define-private (get-current-timestamp)
   (let (
