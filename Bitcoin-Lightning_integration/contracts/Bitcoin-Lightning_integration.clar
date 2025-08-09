@@ -142,7 +142,6 @@
     ))
   )
 )
-
 ;; Make a Lightning Network payment
 (define-public (make-payment 
   (channel-id (buff 32))
