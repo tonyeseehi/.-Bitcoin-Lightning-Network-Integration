@@ -199,7 +199,6 @@
     )
   )
 )
-
 ;; Close a Lightning Network channel
 (define-public (close-channel (channel-id (buff 32)))
   (let (
